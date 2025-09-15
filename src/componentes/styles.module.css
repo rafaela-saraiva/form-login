@@ -1,0 +1,30 @@
+.button {
+    background: linear-gradient(135deg, #4d1ec5, #6b3df0);
+    border-radius: 28px;
+    border: none;
+    padding: 0 32px;
+    height: 56px;
+    color: #fff;
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(77, 30, 197, 0.4);
+    transition: all 0.3s ease;
+  }
+  
+  /* efeito ao passar o mouse */
+  .button:hover {
+    background: linear-gradient(135deg, #6b3df0, #4d1ec5);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(77, 30, 197, 0.6);
+  }
+  
+  /* efeito de clique */
+  .button:active {
+    transform: scale(0.96);
+    box-shadow: 0 3px 8px rgba(77, 30, 197, 0.5);
+  }
+  
